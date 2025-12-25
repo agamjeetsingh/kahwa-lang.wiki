@@ -83,7 +83,7 @@ The `until` lambda trivialises the tokenisation of identifiers/keywords and numb
 
 # Handling Comments
 
-When the tokeniser encounters a "//", it skips characters until we find a '\n' or the program ends. If it finds "/*", it skips characters until we find "*/". So both single line and multi-line comments are handled. Weird combinations like "/*/" and "// /*" have also been tested (first one is a non-closing multi-line comment and the second one is still a single-line comment).
+When the tokeniser encounters a "//", it skips characters until we find a '\n' or the program ends. If it finds `"/*"`, it skips characters until we find `"*/"`. So both single line and multi-line comments are handled. Weird combinations like `"/*/"` and `"// /*"` have also been tested (first one is a non-closing multi-line comment and the second one is still a single-line comment).
 
 # Errors
 
