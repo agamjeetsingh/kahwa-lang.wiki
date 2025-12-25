@@ -1,0 +1,1 @@
+Welcome to the kahwa-lang wiki! Kahwa is a modern OOP programming language inspired by Java, Kotlin and C++! Its various features, semantic guarantees, implementation details and compiler error recovery methods have been detailed in this wiki.
